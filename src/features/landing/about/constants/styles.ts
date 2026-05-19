@@ -1,0 +1,25 @@
+export const ABOUT = Object.freeze({
+  SECTION: "relative overflow-hidden bg-stone-50",
+  CONTAINER: "max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-16 py-16 sm:py-24 lg:py-44",
+  GRID: "grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start",
+  TEXT_PANEL: "flex flex-col",
+  EYEBROW: "text-xs tracking-[0.35em] uppercase text-gold-600 font-sans mb-5 sm:mb-6",
+  HEADLINE_WRAPPER: "overflow-hidden mb-6 sm:mb-8",
+  HEADLINE:
+    "font-serif text-[2rem] sm:text-[2.5rem] lg:text-[3.5rem] leading-[1.1] text-forest-900 font-normal text-balance mb-6 sm:mb-8",
+  HEADLINE_NO_MB:
+    "font-serif text-[2rem] sm:text-[2.5rem] lg:text-[3.5rem] leading-[1.1] text-forest-900 font-normal text-balance",
+  BODY: "text-stone-600 text-sm sm:text-base lg:text-lg leading-relaxed font-light mb-6 sm:mb-8",
+  QUOTE_WRAPPER: "border-l-2 border-gold-500 pl-5 sm:pl-6",
+  QUOTE: "font-serif text-lg sm:text-xl lg:text-2xl italic text-forest-800 leading-relaxed",
+  QUOTE_ATTR: "text-xs tracking-[0.25em] uppercase text-stone-400 mt-3",
+  MOSAIC: "grid grid-cols-2 gap-2 sm:gap-3",
+  MOSAIC_TALL: "col-span-1 row-span-2",
+  MOSAIC_ITEM: "rounded-sm overflow-hidden",
+  MOSAIC_INNER: "w-full h-full relative",
+  OVERLAY: "absolute inset-0",
+  STATS: "grid grid-cols-2 lg:grid-cols-4 border-t border-stone-200 mt-12 sm:mt-16 lg:mt-32",
+  STAT_ITEM: "py-7 sm:py-10 px-4 sm:px-8 border-r border-b lg:border-b-0 border-stone-200 last:border-r-0",
+  STAT_VALUE: "font-serif text-[2.25rem] sm:text-[3rem] lg:text-[3.5rem] leading-none text-forest-900",
+  STAT_LABEL: "text-[10px] sm:text-xs tracking-[0.25em] uppercase text-stone-400 mt-2",
+} as const);
